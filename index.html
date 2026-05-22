@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jelle Kolsters | Exclusieve Tegelwerken & Sanitair</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#1a1a1a', // Zacht, diep zwart
+              secondary: '#6b6b6b', // Luxe steengrijs
+              accent: '#B07D54', // Zacht, aards koper
+              accentLight: '#c99a74', 
+              accentDark: '#8b5a33', 
+              surface: '#faf9f7', // Gebroken wit, luxe en warm (kalksteen)
+              surfaceAlt: '#f0eee9', // Iets donkerder dan surface
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Playfair Display', 'serif'], // Elegant en aards
+            },
+            container: {
+              center: true,
+              padding: '1.5rem',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #faf9f7;
+        color: #1a1a1a;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Playfair Display', serif;
+      }
+      /* Strakke focus styles */
+      *:focus-visible {
+        outline: 1px solid #B07D54;
+        outline-offset: 2px;
+      }
+      /* Custom scrollbar voor luxe feel */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #faf9f7;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #1a1a1a;
+      }
+      ::selection {
+        background: #B07D54;
+        color: #fff;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
